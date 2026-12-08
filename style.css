@@ -13,3 +13,23 @@ img{
 body {
 	font-family: system-ui;
 }
+
+img{ max-width: 50%;}
+
+/* Grid boxs!!!! YAY */
+.grid-boxes{
+	display: grid;
+	grid-template-columns: 
+		repeat(
+			auto-fill,
+			minmax(
+				min(15rem,100%), 1fr
+			)
+		)
+	;
+	grid-template-rows: 1fr;
+	gap: 2rem;
+}
+
+
+

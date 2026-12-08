@@ -1,0 +1,23 @@
+#navbar{
+	border: 2px solid #0000ff;
+	background-color: #FFF9;
+	max-width: max-content;
+	
+	position: fixed;
+	bottom: 1rem;
+	left: 1rem;
+	display: flex;
+}
+
+#navbar a {
+	color: #0000ff;
+text-decoration: none;
+padding: 0.5rem;
+
+}
+
+
+#navbar a:hover{
+	background: #1100ff;
+	color: #FFF9;
+}
